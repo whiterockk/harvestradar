@@ -6,8 +6,10 @@
 name: Daily update
 
 on:
-  schedule:
-    - cron: "17 5 * * 1-5"   # 05:17 UTC (06:17 or 07:17 in Paris), Monday to Friday
+  # Automatic updates stopped on 17 December 2026 at the owner's request (the workflow is also disabled on
+  # GitHub). To restart them: put back the schedule below and enable the workflow in the Actions tab.
+  # schedule:
+  #   - cron: "17 5 * * 1-5"   # 05:17 UTC (06:17 or 07:17 in Paris), Monday to Friday
   workflow_dispatch:
     inputs:
       deterministic_notes:
